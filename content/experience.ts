@@ -28,11 +28,13 @@ export const experience: Experience = {
   role: "Analytics / AI Engineer",
   employer: "Quantegy Analytics · Consulting",
   summary:
-    "Consulting work for healthcare, insurance, and consumer-products clients, mostly on three things: LLM features people use every day, a store-placement model tested against a control group, and the data pipelines both depend on.",
+    "Consulting work for healthcare, home-infusion, insurance, and consumer-products clients, mostly on three things: LLM features people use every day, a store-placement model tested against a control group, and the data pipelines both depend on.",
   highlights: [
     "Shipped an LLM navigation assistant (Claude API) inside a client's analytics platform. Users ask a question in plain English and it sends them to the right dashboard, using a structured catalog of pages. It now answers 150+ questions a day, and on a random sample of 50 logged questions it picked the right page for 46.",
     "Automated client request intake: a Dagster pipeline reads each incoming email, Claude API extracts it into a Pydantic-validated JSON schema, and a ticket is queued for human review in a Streamlit app. Deduplicated on message id so a rerun files nothing twice, with a Slack alert on failure; 100+ requests a month, and 29 of 30 randomly sampled tickets passed review with no edit.",
+    "Classified the free-text hurdle notes that sales reps log into 5 categories for a home-infusion client's sales dashboard, with a local Qwen3.5-4B model. On a public benchmark of 440 complaints it labeled 330 correctly, against 299 for a zero-shot DeBERTa classifier and 286 for embedding similarity.",
     "Ranked stores in a 420-store retail chain for endcap placement, for a consumer-products client, using a stacked decision-tree and linear-regression ensemble on engineered demographic features. Measured the rollout against ranked stores that didn't get the endcap.",
+    "Launched a 13-page sales analytics app for a home-infusion client with Claude Code. I review every diff, and each release is gated on a 106-test pytest suite in GitHub Actions.",
     "Moved 5 executive dashboards to Power BI's .pbip text format so edits made with Claude Code show up as reviewable Git diffs. Claude Code is part of most of my day-to-day client work.",
     "Built Dagster ELT jobs that move patient and financial records from 15+ Redshift tables into Snowflake.",
     "Set up Airflow ingestion for 10+ tables (the largest has 10M+ records), tested with pytest and httpx against mocked APIs.",
