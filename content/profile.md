@@ -96,15 +96,25 @@ confidential and never shared.
 
 ## Skills
 
-Python, Java, C/C++, R, SQL, JavaScript, TypeScript, Bash. Generative AI:
-Claude API, Gemini API, Groq API, Ollama, LangChain, LangGraph, FastMCP, ChromaDB, RAGAS, RAG,
-LLM agents, MCP, structured outputs, LLM evaluation, LLM observability (LangSmith), fine-tuning. ML/DL: PyTorch, TensorFlow, scikit-learn,
-XGBoost, Hugging Face. Data engineering: Snowflake, Redshift, BigQuery,
-PostgreSQL, MongoDB, Apache Kafka, Apache Airflow, Dagster, dbt, Spark. Cloud &
-infra: AWS (S3, Redshift, IAM), Azure, GCP, Docker, Kubernetes, GitHub Actions
-CI/CD. Apps & backend: FastAPI, Flask, Streamlit, Next.js, React, Vite, Supabase,
-Pydantic, pytest, SSE streaming. Analytics: Tableau, Power BI, statistical analysis, A/B
-testing, time-series, causal inference.
+Works with, on client work or in his built projects: Python, SQL, TypeScript.
+Generative AI: Claude API, Gemini API, Groq API, Ollama, LangChain, LangGraph,
+FastMCP, ChromaDB, RAGAS, RAG, LLM agents, MCP, structured outputs, LLM
+evaluation, LLM observability (LangSmith), fine-tuning. ML/DL: PyTorch,
+scikit-learn, XGBoost, Hugging Face. Data engineering: Snowflake, Redshift,
+PostgreSQL, Apache Kafka, Apache Airflow, Dagster, dbt. Cloud & infra: AWS (S3,
+Redshift, Secrets Manager), Docker, GitHub Actions CI/CD. Apps & backend:
+FastAPI, Streamlit, Next.js, React, Vite, Supabase, Pydantic, pytest, SSE
+streaming. Analytics: Tableau, Power BI, causal inference
+(difference-in-differences).
+
+Works within, set up by others: GCP (a client app he ships runs on a GCP
+virtual machine; the deploy job and the credentials are not his), Azure (his
+app reads a client's Microsoft Entra ID groups to control page access; the
+client manages the groups), AWS IAM and VPN (an insurance client's setup).
+
+Coursework or familiarity only: Java, C/C++, R, JavaScript, Bash, TensorFlow,
+Spark, BigQuery, MongoDB, Flask, Kubernetes, statistical analysis, time-series,
+formal A/B testing.
 
 ## Beyond work
 
