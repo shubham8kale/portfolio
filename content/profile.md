@@ -46,7 +46,7 @@ confidential and never shared.
   - Designed the target Snowflake schemas and dimensional models behind 3 client data platforms: fact and dimension tables with conformed dimensions, declared grain, and Type 2 history tracking over raw vendor EHR, API, and CSV feeds.
   - Built the dbt transformation layer for an insurance client, modeling raw Snowflake ingests into analytics-ready tables.
   - Built Dagster ELT pipelines that ingest 4M+ patient and financial records from 15+ Redshift tables into Snowflake, powering analytics across 3 healthcare markets.
-  - Owned end-to-end data engineering for a correctional-healthcare client: Dagster pipelines ingesting 120+ tables of vendor EHR and CSV data into structured Snowflake schemas across 15 counties.
+  - Owned the pharmacy, medical and patient metrics workstream for a correctional-healthcare client across 8 counties: Dagster pipelines loading about 30 source tables into 21 Snowflake fact and dimension tables.
   - Resolved an extraction bottleneck via parallel multi-table ingestion (~5x throughput; a full load went from 3 hours to under 45 minutes) with REST API integration, S3 archival, and Pydantic schema validation in a Dockerized CLI framework adopted by 4 client teams.
   - Scheduled 10+ table ingestion on Airflow (largest table 10M+ records) with pytest/httpx tests on mocked APIs.
   - Secured 2 client environments end to end: AWS IAM/VPN access policies, Secrets Manager credentials, role-based Snowflake access, and PII redaction of credit-card data.
